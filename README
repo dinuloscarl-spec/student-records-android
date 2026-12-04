@@ -1,0 +1,31 @@
+# Student Records
+
+A CRUD Android app (Kotlin, Jetpack Compose, Room) for managing student records: name, course and year level. Built by a team of five using Git, GitHub and Android Studio.
+
+## Team
+
+| Member | Role | Feature |
+|---|---|---|
+| Member 1: ______ | Team Leader / Repo Maintainer | Project setup, database, docs |
+| Member 2: ______ | Developer | Create (add screen, validation) |
+| Member 3: ______ | Developer | Read (list and search) |
+| Member 4: ______ | Developer | Update (edit screen) |
+| Member 5: ______ | Developer / UI | Delete and app theme |
+
+## How to clone and run
+
+1. Install Git and the latest stable Android Studio.
+2. `git clone https://github.com/<your-team>/student-records-android.git`
+3. Open the folder in Android Studio, click Trust Project, and wait for Gradle sync.
+4. Pick an emulator or a phone with USB debugging, then click Run.
+
+On first launch the app loads 5 sample students.
+
+## Screenshot
+
+_Add an emulator screenshot here once the app runs._
+
+## Team motto
+
+Team motto: Code Hard, Gain hard
+
