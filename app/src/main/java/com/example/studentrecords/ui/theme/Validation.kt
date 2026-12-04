@@ -1,5 +1,6 @@
 package com.example.studentrecords.util
 
+// Validates student details and returns an error message if invalid
 fun validateStudent(name: String, course: String, yearText: String): String? {
     if (name.isBlank()) return "Name is required"
     if (course.isBlank()) return "Course is required"
