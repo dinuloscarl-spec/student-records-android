@@ -11,6 +11,7 @@ import com.example.studentrecords.StudentViewModel
 import com.example.studentrecords.data.Student
 import com.example.studentrecords.util.validateStudent
 
+// UI screen that provides a form to input, validate, and save a new student record.
 @Composable
 fun AddStudentScreen(viewModel: StudentViewModel, onDone: () -> Unit) {
     var name by remember { mutableStateOf("") }
